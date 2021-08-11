@@ -2,11 +2,15 @@
 <p>
 OpenMF is currently able to extract data of SMS(text messages), Facebook, WhatsApp, Browser history, Bluetooth data, EXIF data from images, Location history, General information of the device, Call logs, and Contacts. Data can be extracted from CMD as well as using API(POSTMAN) or from Frontend also.
 </p>
+**Extract Data from rooted Android device**
 
 Connect a rooted Android device using a data cable to your system, make sure that you have enabled the USB debugging.
 
 Run the following code `python collector.py --option all --session_name CaseName --tags tag1,tag2`
 
+**Convert the data .db files to readable format like .tsv/.json**
+
+Run converter.py and pass three arguments, the first one contains path to .db file, the second argument contains desired path to store converted files and the last argument contains file type (either `.json` or `.tsv` ) for e.g. `python converter.py /home/user/Downloads/accounts.db /home/user/data/ json` converts `accounts.db` files in `.json` format.
 
 ***
 
