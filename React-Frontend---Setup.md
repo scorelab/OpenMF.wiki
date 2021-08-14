@@ -1,7 +1,7 @@
 Setting up frontend for OpenMF
 ==============================
 
-## Fork, Clone and Remote
+## Fork, Clone, and Remote
 If you have not forked and cloned this repository before, please go to this [Forking and Cloning](https://github.com/scorelab/OpenMF/wiki/Forking-and-Cloning) wiki page to get instructions regarding the same.
 
 ## General Guidelines
@@ -9,9 +9,9 @@ If you have not forked and cloned this repository before, please go to this [For
  - Before working on any issue, kindly go through the instructions given in the     [Contribution Guidelines](https://github.com/scorelab/OpenMF/wiki/Contribution-Guidelines) and readme the file carefully.
  - Also before raising an issue make sure that you have checked out, whether the issue is not created previously.
  - For each issue, a detailed explanation is mentioned in the issue ticket itself, for more details refer to [Issue templates](https://github.com/scorelab/OpenMF/tree/master/.github/ISSUE_TEMPLATE).
- - while making any new component, make sure that you have wrapped that component inside a page component, for have an idea about this please refer [src->pages](src/pages/) folder.
- - While making any component for any specific role, make sure that the code for the all related components is kept in the folder specific to that user. For example, if your are working on an component related to **Extractor**, then you should keep in [src->components->Extractor](src/components/Extractor/).
- - Kindly keep the source code in the [src->pages](src/pages/) folder while making specific pages.
+ - while making any new component, make sure that you have wrapped that component inside a page component, for have an idea about this please refer [src->pages](https://github.com/scorelab/OpenMF/tree/master/React-frontend/src/pages/) folder.
+ - While making any component for any specific role, make sure that the code for all related components is kept in the folder specific to that user. For example, if you are working on a component related to **Extractor**, then you should keep in [src->components->Extractor](https://github.com/scorelab/OpenMF/tree/master/React-frontend/src/components/Extractor).
+ - Kindly keep the source code in the [src->pages](https://github.com/scorelab/OpenMF/tree/master/React-frontend/src/pages/) folder while making specific pages.
  - Please make sure to adhere to the folder structure of the project.
 
 
