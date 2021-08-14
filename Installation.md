@@ -1,24 +1,23 @@
-# SetUp and Run
 
 
-## Fork, Clone and Remote
+## Fork, Clone, and Remote
 
-1. **Fork** :-  If You want to Contribute to this project you will need to have your own   copy of the project as your Remote repository over GitHub. For this purpose, you can fork the project by clicking the **Fork** Button that you can be found on the top right corner of the landing page of this repository.Refer the below picture :-
+1. **Fork**:-  If You want to contribute to this project you will need to have your own copy of the project as your Remote repository over GitHub. For this purpose, you can fork the project by clicking the **Fork** Button that you can be found on the top right corner of the landing page of this repository. Refer to the below picture:-
     <br ></br>
     ![forkImage](https://user-images.githubusercontent.com/64790109/129328021-89fcf73b-5b3c-4a4a-95c6-8fc96961d196.jpeg)
 
 
-1. **Clone** :- After forking the Project, run the following command inside any  specific directory :-
+1. **Clone**:- After forking the project, run the following command inside any specific directory :-
 
     ```
     $ git clone https://github.com/YOUR_GITHUB_USER_NAME/OpenMF.git
     ```
-2. **Remote** :- By defualt after clonning the remote pointing to your remote repository is the **origin** remote. To keep track of the original repository, you should add another remote named **upstream**. For this Project, it can be done by running the following command -
+2. **Remote**:- By default after cloning the remote pointing to your remote repository is the **origin** remote. To keep track of the original repository, you should add another remote named **upstream**. For this project, it can be done by running the following command -
 
     ```
     $ git remote add upstream https://github.com/scorelab/OpenMF.git
     ```
-    You can also check out whether **upstream** remote is correctly added or not by using the following command :-
+    You can also check out whether **upstream** remote is correctly added or not by using the following command:-
     ```
     $ git remote -v
     ```
@@ -47,4 +46,4 @@ $ git reset --hard upstream/master
 $ git push origin master
 ```
 
-**Note**: Always keep remmeber to sync your local repository to the upstream repository before raising a PR.
+**Note**: Always keep remember to sync your local repository to the upstream repository before raising a PR.
