@@ -1,6 +1,5 @@
 
 # OpenMF - Flask Backend
-----------------
 
 ## Fork, Clone, and Remote
 If you have not forked and cloned this repository before, please go to this [Forking and Cloning](https://github.com/scorelab/OpenMF/wiki/Forking-and-Cloning) wiki page to get instructions regarding the same.
