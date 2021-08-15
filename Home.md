@@ -16,8 +16,8 @@
 
 
 <p align="center">
-OpenMF is an open-source forensic tool by Sustainable Computational Research Lab (SCoRe Lab) for Android smartphones that helps digital forensic investigators throughout the digital forensic investigation life cycle.
+OpenMF is an open-source forensic tool by SCoRe Lab for Android smartphones that helps digital forensic investigators throughout the digital forensic investigation life cycle.
 <br> 
-For e.g. let us say we have a crime scene in which we have captured some suspects and we have their mobile phones. If we want to extract all the data from their phones and see which of them are actually involved in the crime scene then we require a software to perform this task and produce Meaningful evidence and Analysis report for every phone (Digital forensic case).
+For e.g. let us say we have a crime scene in which we have captured some suspects and we have their mobile phones. If we want to extract all the data from their phones and see which of them are actually involved in the crime scene then we require software to perform this task and produce Meaningful evidence and Analysis report for every phone (Digital forensic case).
 </p>
 
